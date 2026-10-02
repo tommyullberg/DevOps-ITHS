@@ -8,3 +8,4 @@ För att skydda huvudgrenen har jag ställt in att alla ändringar måste gå vi
 
 ## Tagging and versioning
 Version v0.1.0 är den första sparade punkten i repot. Den innehåller grundläggande konfiguration som en pull request-mall och codeowners, men ännu ingen applikation. Nollan först indikerar att systemet fortfarande kan ändras fritt. Framtida versionsnummer styrs av mina commit-meddelanden. En 'fix' ökar den sista siffran (patch), en 'feat' ökar mellansiffran (minor), medan en 'docs' inte påverkar versionen alls.
+

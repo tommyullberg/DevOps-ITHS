@@ -1,4 +1,8 @@
-name: Build and Test Pipeline
+# ==============================================================================
+# Exercise: two scripts, one pipeline, a gate that stops execution.
+# ==============================================================================
+
+name: Build and Test Pipeline - Excercise
 
 on:
   push:

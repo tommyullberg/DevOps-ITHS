@@ -16,3 +16,10 @@ node_modules/
 # Logs
 logs/
 *.log
+
+# AI Agents
+
+SKILLS.md
+AGENTS.md
+GEMINI.md
+CLAUDE.md

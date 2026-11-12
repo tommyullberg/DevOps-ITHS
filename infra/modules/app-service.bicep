@@ -13,7 +13,7 @@ param linuxFxVersion string
 @description('Id of the Log Analytics workspace that gets the logs.')
 param workspaceId string
 
-resource appService 'Microsoft.Web/sites@2024-04-01' = {
+resource appService 'Microsoft.Web/sites@2025-03-01' = {
   name: appName
   location: location
   properties: {
@@ -21,13 +21,20 @@ resource appService 'Microsoft.Web/sites@2024-04-01' = {
     httpsOnly: true
     siteConfig: {
       linuxFxVersion: linuxFxVersion
-      alwaysOn: false
-      ftpsState: 'Disabled'
+      // Kept commented out to match the course template for zip deployment.
+      // alwaysOn: false
+      // ftpsState: 'Disabled'
       appSettings: [
+        // Required so App Service runs npm install during zip deployment.
         {
-          name: 'PORT'
-          value: '8080'
+          name: 'SCM_DO_BUILD_DURING_DEPLOYMENT'
+          value: 'true'
         }
+        // Linux App Service sets PORT=8080 automatically; kept commented out for reference.
+        // {
+        //   name: 'PORT'
+        //   value: '8080'
+        // }
       ]
     }
   }

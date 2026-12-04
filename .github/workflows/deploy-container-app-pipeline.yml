@@ -78,3 +78,4 @@ jobs:
             --query "[0].properties.latestRevisionFqdn" \
             --output tsv)
           ./scripts/health-check.sh "https://$REVISION_FQDN/health" "${{ github.sha }}"
+          ./scripts/smoke-test-links.sh "https://$REVISION_FQDN"

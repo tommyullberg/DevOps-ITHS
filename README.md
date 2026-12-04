@@ -6,6 +6,10 @@ The project revolves around integrating and operating **Waypoint**, a Node.js/Ex
 
 Course Info: [DevOps-utveckling](https://www.iths.se/utbildningar/devops-utveckling/)
 
+## Reports & Documentation
+
+- [Incident report](docs/incident-report.md)
+
 ---
 
 ## Course Curriculum & Modules
@@ -57,4 +61,4 @@ Course Info: [DevOps-utveckling](https://www.iths.se/utbildningar/devops-utveckl
 - **Runtime & Web Stack:** Node.js, Express, npm, SQLite
 - **Security & Quality:** Dependency auditing (npm audit), vulnerability scanning, secrets management
 - **Observability:** Application logging, log streaming (Azure CLI tail), health checks, metrics, diagnostic monitoring
-Testing path-ignore for documentation.
+

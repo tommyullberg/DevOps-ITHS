@@ -54,7 +54,7 @@ After scale-to-zero (`REPLICAS: 0` at `12:20:02`), requesting `GET /links/mKe96j
 ## What I am doing about it
 
 - **Add functional post-deploy smoke testing:** Created `scripts/smoke-test-links.sh` and added it to `.github/workflows/deploy-container-app-pipeline.yml` so every deployment verifies `POST /links` (`201`), `GET /links/:code` (`200`), and `GET /:code` (`302`) in addition to `GET /health`. *Status: Done (verified in run `47326070665`).*
-- **Document the ephemeral storage limitation and rollback impact:** Add an explicit note in `docs/runbook.md` explaining that local SQLite data does not survive new revisions or scale-to-zero, and that rolling back also starts a fresh container. *Status: Planned for Module 12 (`docs/runbook.md`).*
+- **Document the ephemeral storage limitation and rollback impact:** Add an explicit note in `docs/runbook.md` explaining that local SQLite data does not survive new revisions or scale-to-zero, and that rolling back also starts a fresh container. *Status: Done (documented in `docs/runbook.md`).*
 - **Move link storage to an external database before production use:** Provision a managed external database (such as Azure SQL Database configured via `SQL_CONNECTION_STRING`) so link data is decoupled from container lifecycles. *Status: Planned before any real production workload (intentionally not provisioned in the course environment to stay within the student Azure budget).*
 
 ## Improvement, measured

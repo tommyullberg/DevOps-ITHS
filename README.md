@@ -8,6 +8,7 @@ Course Info: [DevOps-utveckling](https://www.iths.se/utbildningar/devops-utveckl
 
 ## Reports & Documentation
 
+- [Runbook](docs/runbook.md)
 - [Incident report](docs/incident-report.md)
 
 ---
@@ -61,4 +62,3 @@ Course Info: [DevOps-utveckling](https://www.iths.se/utbildningar/devops-utveckl
 - **Runtime & Web Stack:** Node.js, Express, npm, SQLite
 - **Security & Quality:** Dependency auditing (npm audit), vulnerability scanning, secrets management
 - **Observability:** Application logging, log streaming (Azure CLI tail), health checks, metrics, diagnostic monitoring
-
